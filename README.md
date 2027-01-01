@@ -1,6 +1,8 @@
 <div align="center">
 
-# Ehtesham Saifi
+<p>
+  <img src="./assets/handwritten-name.svg" alt="Ehtesham Saifi" width="580" />
+</p>
 
 <p>
   <img src="https://img.shields.io/badge/Status-Open%20to%20Collaborate-378ADD?style=flat-square&labelColor=0a0a0a" />
