@@ -42,48 +42,60 @@ A hyperlocal on-demand home services marketplace built for **Tier 3 & 4 India** 
 
 ## 🌟 Featured Projects
 
-Projects from our collaboration and [Sugam’s portfolio](https://github.com/Sugamdeol), with original repository ownership preserved.
+A selection of the products I work on, including shared projects built with [Sugam Deol](https://github.com/Sugamdeol).
 
-<table align="center">
+<table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-**[📸 UltraReal Prompt Architect](https://github.com/Sugamdeol/UltraReal-Prompt-Architect)**
-Agent skill that turns short ideas into photorealistic image-generation prompts — photography briefs, not keyword dumps.
+### [Jeeniq](https://jeeniq.in)
+**Hyperlocal home services**
+
+Co-building a marketplace aimed at bringing convenient home services to underserved Indian cities.
+
+[![Visit Jeeniq](https://img.shields.io/badge/Explore-Jeeniq-10B981?style=flat-square)](https://jeeniq.in)
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-**[🥗 CalcuBite](https://github.com/Sugamdeol/CalcuBite)** · [Live](https://nutriscanai.vercel.app/)
-Snap your food, get an instant AI-powered nutrition breakdown.
+### [Lab20](https://lab20-cbse.vercel.app/)
+**Interactive science practicals**
+
+3D virtual Physics and Chemistry experiments, procedural guidance and viva revision for CBSE learners.
+
+[![Visit Lab20](https://img.shields.io/badge/Explore-Lab20-0E7490?style=flat-square)](https://lab20-cbse.vercel.app/)
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-**[📝 parchi](https://github.com/Sugamdeol/parchi)** · [Live](https://parchibysd.vercel.app)
-No-login, privacy-first text sharing — likho, chhota link banao, WhatsApp pe bhejo.
+### [Labora](https://labora12.vercel.app/)
+**Virtual practical learning**
+
+A digital practical laboratory with interactive experiments and revision resources across science subjects, including Biology.
+
+[![Visit Labora](https://img.shields.io/badge/Explore-Labora-7C3AED?style=flat-square)](https://labora12.vercel.app/)
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-**[🥛 Doodh Diary Hisab](https://github.com/Sugamdeol/doodh-diary-hisab)** · [Live](https://doodhhisabsd.vercel.app)
-PWA for dairy farmers to log milk production & manage monthly hisab.
+### [KINETIC](https://kinetic3d.vercel.app/)
+**Fitness, made visual**
+
+Interactive 3D anatomy and exercise-form guidance designed to make training easier to understand.
+
+[![Visit KINETIC](https://img.shields.io/badge/Explore-KINETIC-F59E0B?style=flat-square)](https://kinetic3d.vercel.app/)
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td colspan="2" valign="top">
 
-**[🎓 JEE Predictor](https://github.com/Sugamdeol/jee-predictor)**
-JEE Mains 2026 percentile & rank predictor with NIT/IIIT cutoff analysis.
+### [CalcuBite](https://github.com/Sugamdeol/CalcuBite) · [Live](https://nutriscanai.vercel.app/)
+**AI-powered nutrition tracking · Contributor**
 
-</td>
-<td width="50%">
-
-**[🔥 RoastMaster AI](https://github.com/Sugamdeol/roastmaster-ai)** · [Live](https://roastmaster-ai.vercel.app)
-Upload a selfie, get roasted — personas, intensity levels & audio playback.
+Snap a photo of your food to get an AI-assisted nutrition breakdown. I contribute to this collaborative project; the repository is owned by Sugam Deol.
 
 </td>
 </tr>
@@ -91,7 +103,7 @@ Upload a selfie, get roasted — personas, intensity levels & audio playback.
 
 ---
 
-## 💻 More from my public repositories
+## 💻 Featured repositories
 
 <table>
 <tr>
