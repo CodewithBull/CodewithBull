@@ -1,7 +1,7 @@
 <div align="center">
 
 <p>
-  <img src="./assets/handwritten-name.svg" alt="Hello! I’m Ehtesham — I turn ideas into products" width="580" />
+  <img src="./assets/profile-header-teal.svg" alt="Hello! I’m Ehtesham — I turn ideas into products" width="580" />
 </p>
 
 <p>
