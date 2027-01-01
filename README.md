@@ -175,20 +175,6 @@ An AI-assisted Indian stock-market research project combining web interfaces, ma
 </p>
 
 
-## 📓 Shipping log
-
-A snapshot of the latest verified public commits across selected solo and shared projects. These are repository updates, not a claim that I authored every commit.
-
-<!-- SHIPPING_LOG_START -->
-| Date (UTC) | Public repository | Latest change |
-| :--- | :--- | :--- |
-| 2027-01-01 | [CalcuBite (shared)](https://github.com/Sugamdeol/CalcuBite) | [Make CalcuBite free for everyone, remove paywall, cache v27](https://github.com/Sugamdeol/CalcuBite/commit/2e3d1c596ad759754706df4d14cc2d609a74fdeb) |
-| 2026-10-24 | [Bijli Watch](https://github.com/CodewithBull/esp32-home-energy-monitor) | [Initial release: ESP32 energy monitor, Flask dashboard, UP slab bill estimator and simulator](https://github.com/CodewithBull/esp32-home-energy-monitor/commit/c74750acd06415861d5b00908861e617f48342e7) |
-| 2026-10-24 | [Hostel Hisab](https://github.com/CodewithBull/roommate-expense-tracker) | [Initial release: offline-first hostel hisab PWA with minimum settlements, WhatsApp and UPI links](https://github.com/CodewithBull/roommate-expense-tracker/commit/9a7e6278d33e0a701089c0846702f50f1604c6c4) |
-| 2026-10-24 | [Bharat Bill API](https://github.com/CodewithBull/bharat-bill-api) | [Initial release: GST billing API with CGST/SGST vs IGST split, printable invoices and UPI links](https://github.com/CodewithBull/bharat-bill-api/commit/39bd2d2091922c7a48740a0f1500ec717d359700) |
-| 2025-08-04 | [Nexstock](https://github.com/CodewithBull/Nexstock) | [Update README.md](https://github.com/CodewithBull/Nexstock/commit/925cb2a1f823b09e47cd52875a95d5f7b6fc5b70) |
-<!-- SHIPPING_LOG_END -->
-
 ## 📊 GitHub activity
 
 <div align="center">
