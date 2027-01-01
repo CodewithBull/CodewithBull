@@ -1,0 +1,35 @@
+name: Refresh public shipping log
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/update_shipping_log.py', '.github/workflows/shipping-log.yml']
+  schedule:
+    - cron: '37 2 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: profile-shipping-log
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout profile
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Read public repository activity
+        run: python3 scripts/update_shipping_log.py
+      - name: Commit only a genuine change
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "No source activity changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: refresh verified public shipping log"
+          git push origin HEAD:main
