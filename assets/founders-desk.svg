@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-labelledby="title desc">
+  <title id="title">The Founder's Desk</title>
+  <desc id="desc">Ehtesham Saifi's ink-and-paper notebook. Entrepreneurship, useful products, and a repeatable build, ship, learn cycle. An original line drawing of a notebook, pen, pencil and small coffee cup.</desc>
+  <defs>
+    <pattern id="paper" width="7" height="7" patternUnits="userSpaceOnUse">
+      <path d="M1 2h.6 M5 5h.5" stroke="#806d50" opacity=".055" stroke-width=".7"/>
+    </pattern>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M-2 6 6-2M4 8 8 4" stroke="#252c2a" opacity=".24" stroke-width=".6"/>
+    </pattern>
+    <style>
+      .mark{stroke-dasharray:200;stroke-dashoffset:0;animation:ink 1.7s cubic-bezier(.2,.75,.3,1) 1}
+      @keyframes ink{from{stroke-dashoffset:200}to{stroke-dashoffset:0}}
+      @media(prefers-reduced-motion:reduce){.mark{animation:none}}
+    </style>
+  </defs>
+  <rect width="900" height="280" rx="6" fill="#f4efe3"/>
+  <rect width="900" height="280" rx="6" fill="url(#paper)"/>
+  <rect x="12" y="12" width="876" height="256" rx="2" fill="none" stroke="#b4a78c" stroke-width="1"/>
+  <g fill="#26312e">
+    <text x="32" y="39" font-family="monospace" font-size="12" letter-spacing="2">BYTEBUILDRZ  /  FIELD NOTES</text>
+    <path d="M31 49H869" stroke="#26312e" stroke-opacity=".65"/>
+    <text x="34" y="101" font-family="Georgia,serif" font-weight="700" font-size="41">The Founder's</text>
+    <text x="34" y="147" font-family="Georgia,serif" font-weight="700" font-size="47">Desk.</text>
+    <path class="mark" d="M37 159Q113 150 206 155T325 154" stroke="#9b4738" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+    <text x="36" y="187" font-family="Georgia,serif" font-size="18">Entrepreneurship. Practical products.</text>
+    <text x="36" y="210" font-family="Georgia,serif" font-size="18">Real problems, thoughtful solutions.</text>
+    <g font-family="monospace" font-size="12" letter-spacing=".9">
+      <text x="36" y="245">RESEARCH</text><text x="113" y="245" fill="#9b4738">→</text>
+      <text x="137" y="245">BUILD</text><text x="184" y="245" fill="#9b4738">→</text>
+      <text x="207" y="245">SHIP</text><text x="245" y="245" fill="#9b4738">→</text>
+      <text x="269" y="245">LEARN</text>
+    </g>
+  </g>
+  <g transform="translate(460 57)" stroke="#26312e" stroke-width="1.7" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M31 169 328 169" stroke-opacity=".24"/>
+    <path d="M76 44 182 22 321 68 211 171 66 133Z" fill="#d8cbb7" opacity=".8"/>
+    <path d="M68 38 179 12 316 58 208 155 60 119Z" fill="#e9dfce"/>
+    <path d="M61 29Q113 14 177 9L202 110Q135 112 54 129Z" fill="#fffaf0"/>
+    <path d="M177 9Q243 22 318 50L208 155Q201 127 202 110Z" fill="#fbf5e9"/>
+    <path d="M180 13 203 109Q204 135 208 155" stroke-width="2.4"/>
+    <path d="M58 132 205 158 318 54M58 135 205 162 319 58" stroke-opacity=".45"/>
+    <path d="M78 45 155 29M76 54 152 39M73 65 152 49M69 76 156 59M66 88 158 71M62 101 163 84" stroke="#a28e73" stroke-width=".8"/>
+    <path d="M199 33 275 57M200 45 259 61M202 57 248 72" stroke="#a28e73" stroke-width=".8"/>
+    <path d="m202 80 44 11-22 24-44-11Z" fill="url(#hatch)"/>
+    <path d="m238 88 19-14 9 3M257 74l-4 7m4-7-8-1" stroke="#9b4738" stroke-width="1.6"/>
+    <path d="M127 70 140 76 155 59" stroke="#9b4738" stroke-width="2"/>
+    <path d="M213 119 228 160 220 174 215 158 207 152Z" fill="#9b4738" stroke="#9b4738"/>
+    <g transform="rotate(-23 54 157)">
+      <rect x="12" y="153" width="79" height="9" rx="4" fill="#34443f"/>
+      <path d="M91 153l13 4.5-13 4.5z" fill="#d4ba84"/>
+      <path d="M99 156l5 1.5-5 1.5" fill="#26312e"/>
+      <path d="M21 153v9M27 153v9" stroke="#d4ba84"/>
+    </g>
+    <g transform="translate(318 5)">
+      <ellipse cx="43" cy="73" rx="37" ry="12" stroke-opacity=".6"/>
+      <path d="M21 36 26 64Q43 75 59 64L64 36" fill="#e7d5b7"/>
+      <ellipse cx="42.5" cy="36" rx="21.5" ry="7.5" fill="#faf4e7"/>
+      <ellipse cx="42.5" cy="37" rx="17" ry="4.4" fill="#553b2b"/>
+      <path d="M64 42Q82 31 82 46Q82 57 62 58"/>
+      <path d="M35 20q-5-7 1-13M47 19q7-6 1-13" stroke-opacity=".65"/>
+    </g>
+    <path class="mark" d="M15 12Q38 9 54 23" stroke="#9b4738" stroke-width="2"/>
+    <path d="m48 14 6 9-10 1" stroke="#9b4738"/>
+    <text x="1" y="3" fill="#9b4738" stroke="none" font-family="Georgia,serif" font-style="italic" font-size="14">ideas in progress</text>
+  </g>
+  <text x="869" y="249" text-anchor="end" fill="#786752" font-family="monospace" font-size="11">FOLIO 001</text>
+</svg>
