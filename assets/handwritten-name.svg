@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 126" width="740" height="126" role="img" aria-labelledby="title">
-<title id="title">Ehtesham Saifi</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 178" width="740" height="178" role="img" aria-labelledby="title">
+<title id="title">Ehtesham Saifi — I turn ideas into products.</title>
 <g fill="none" stroke="#ff527d" stroke-linecap="round" stroke-linejoin="round">
 <g transform="translate(44.5 0)"><path d="M54 24 C40 10 16 17 14 33 C12 43 23 50 33 50 C17 54 8 64 9 78 C11 95 36 99 59 85" stroke-width="12"/><path d="M17 53 Q34 49 50 48" stroke-width="8"/></g>
 <g transform="translate(108.5 0)"><path d="M10 93 Q17 56 25 20 C28 8 29 12 27 25 L13 75 C23 56 35 48 42 55 C47 61 37 85 44 91 Q49 94 53 88" stroke-width="11"/></g>
@@ -14,5 +14,34 @@
 <g transform="translate(608.5 0)"><path d="M16 55 Q6 88 14 91 Q20 94 25 88" stroke-width="10"/><path d="M22 38 L23 36" stroke-width="12"/></g>
 <g transform="translate(632.5 0)"><path d="M9 104 Q17 67 28 31 C37 7 49 15 45 26 C42 40 29 51 16 55" stroke-width="11"/><path d="M5 60 Q21 58 37 55" stroke-width="8"/></g>
 <g transform="translate(671.5 0)"><path d="M16 55 Q6 88 14 91 Q20 94 25 88" stroke-width="10"/><path d="M22 38 L23 36" stroke-width="12"/></g>
+</g>
+<g transform="translate(133.93 119) scale(0.43)" fill="none" stroke="#9467e6" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+<path transform="translate(0 0)" d="M8 20 Q27 17 43 18 M26 19 Q20 56 17 88 M2 91 Q20 88 34 89"/>
+
+<path transform="translate(68 0)" d="M23 34 Q18 55 12 77 C8 94 17 97 31 86 M4 56 Q19 53 35 51"/>
+<path transform="translate(105 0)" d="M17 52 Q5 79 9 87 C15 99 30 89 42 56 Q35 87 44 91 Q49 94 53 88"/>
+<path transform="translate(158 0)" d="M10 92 L20 53 L16 72 Q31 45 41 57"/>
+<path transform="translate(201 0)" d="M10 92 L20 53 L16 74 Q33 47 42 56 C48 64 35 86 44 91 Q49 94 53 88"/>
+
+<path transform="translate(277 0)" d="M16 55 Q6 88 14 91 Q20 94 25 88 M22 38 l1 -2"/>
+<path transform="translate(301 0)" d="M41 56 C23 41 9 58 8 76 C7 94 22 100 36 83 Q45 69 55 20 Q42 62 40 80 C37 94 48 94 54 88"/>
+<path transform="translate(355 0)" d="M7 72 C26 75 43 58 33 50 C22 42 11 56 9 69 C3 91 21 101 42 84"/>
+<path transform="translate(402 0)" d="M40 56 C23 41 9 58 8 76 C7 94 22 100 36 83 Q43 73 46 54 Q35 87 44 91 Q49 94 53 88"/>
+<path transform="translate(454 0)" d="M36 54 C26 43 10 51 11 62 C12 72 32 71 31 83 C29 97 13 96 5 87"/>
+
+<path transform="translate(520 0)" d="M16 55 Q6 88 14 91 Q20 94 25 88 M22 38 l1 -2"/>
+<path transform="translate(544 0)" d="M10 92 L20 53 L16 74 Q33 47 42 56 C48 64 35 86 44 91 Q49 94 53 88"/>
+<path transform="translate(597 0)" d="M23 34 Q18 55 12 77 C8 94 17 97 31 86 M4 56 Q19 53 35 51"/>
+<path transform="translate(634 0)" d="M30 50 C11 47 3 72 9 86 C15 100 36 92 43 74 C48 64 43 51 30 50"/>
+
+<path transform="translate(707 0)" d="M9 113 L21 53 L15 78 C27 52 46 45 46 65 C46 84 28 98 15 84"/>
+<path transform="translate(759 0)" d="M10 92 L20 53 L16 72 Q31 45 41 57"/>
+<path transform="translate(802 0)" d="M30 50 C11 47 3 72 9 86 C15 100 36 92 43 74 C48 64 43 51 30 50"/>
+<path transform="translate(852 0)" d="M41 56 C23 41 9 58 8 76 C7 94 22 100 36 83 Q45 69 55 20 Q42 62 40 80 C37 94 48 94 54 88"/>
+<path transform="translate(906 0)" d="M17 52 Q5 79 9 87 C15 99 30 89 42 56 Q35 87 44 91 Q49 94 53 88"/>
+<path transform="translate(959 0)" d="M40 57 C30 43 13 53 9 70 C2 93 22 100 40 84"/>
+<path transform="translate(1004 0)" d="M23 34 Q18 55 12 77 C8 94 17 97 31 86 M4 56 Q19 53 35 51"/>
+<path transform="translate(1041 0)" d="M36 54 C26 43 10 51 11 62 C12 72 32 71 31 83 C29 97 13 96 5 87"/>
+<path transform="translate(1084 0)" d="M6 91 l1 -1"/>
 </g>
 </svg>
