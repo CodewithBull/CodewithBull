@@ -193,7 +193,6 @@ A snapshot of the latest verified public commits across selected solo and shared
 
 <div align="center">
 
-<img alt="GitHub contribution statistics" height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=CodewithBull&amp;theme=tokyonight" />
 <img alt="Languages by public commits" height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=CodewithBull&amp;theme=tokyonight" />
 
 <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=CodewithBull&amp;theme=tokyonight&amp;hide_border=true&amp;ring=38BDF8&amp;fire=F59E0B" />
