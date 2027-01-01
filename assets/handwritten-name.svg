@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 188" width="850" height="188" role="img" aria-labelledby="title">
-<title id="title">Hello! I’m Ehtesham — I think, therefore I am.</title>
+<title id="title">Hello! I’m Ehtesham — I think</title>
 <g transform="translate(4.579999999999984 4) scale(0.98)" fill="none" stroke="#ff527d" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
 <path d="M19 20 Q10 59 9 92 M61 18 Q48 62 48 92 M14 56 Q38 52 53 54" transform="translate(0 0)"/>
 <path d="M7 72 C26 75 43 58 33 50 C22 42 11 56 9 69 C3 91 21 101 42 84" transform="translate(70 0)"/>
@@ -21,30 +21,12 @@
 <path d="M40 56 C23 41 9 58 8 76 C7 94 22 100 36 83 Q43 73 46 54 Q35 87 44 91 Q49 94 53 88" transform="translate(732 0)"/>
 <path d="M10 92 L19 53 Q14 79 16 75 C26 55 36 48 40 57 Q43 63 34 91 C48 59 57 50 64 56 C70 63 58 86 65 91 Q69 94 75 87" transform="translate(784 0)"/>
 </g>
-<g transform="translate(162.28999999999996 115) scale(0.54)" fill="none" stroke="#9467e6" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
-<path d="M8 20 Q27 17 43 18 M26 19 Q20 56 17 88 M2 91 Q20 88 34 89" transform="translate(0 0)"/>
-
-<path d="M23 34 Q18 55 12 77 C8 94 17 97 31 86 M4 56 Q19 53 35 51" transform="translate(69 0)"/>
-<path d="M10 93 Q17 56 25 20 C28 8 29 12 27 25 L13 75 C23 56 35 48 42 55 C47 61 37 85 44 91 Q49 94 53 88" transform="translate(106 0)"/>
-<path d="M16 55 Q6 88 14 91 Q20 94 25 88 M22 38 l1 -2" transform="translate(159 0)"/>
-<path d="M10 92 L20 53 L16 74 Q33 47 42 56 C48 64 35 86 44 91 Q49 94 53 88" transform="translate(183 0)"/>
-<path d="M12 92 Q19 54 27 20 M17 75 L47 51 M19 74 Q30 70 37 89 Q43 94 50 88" transform="translate(236 0)"/>
-<path d="M12 87 Q12 96 5 103" transform="translate(290 0)"/>
-
-<path d="M23 34 Q18 55 12 77 C8 94 17 97 31 86 M4 56 Q19 53 35 51" transform="translate(334 0)"/>
-<path d="M10 93 Q17 56 25 20 C28 8 29 12 27 25 L13 75 C23 56 35 48 42 55 C47 61 37 85 44 91 Q49 94 53 88" transform="translate(371 0)"/>
-<path d="M7 72 C26 75 43 58 33 50 C22 42 11 56 9 69 C3 91 21 101 42 84" transform="translate(424 0)"/>
-<path d="M10 92 L20 53 L16 72 Q31 45 41 57" transform="translate(471 0)"/>
-<path d="M7 72 C26 75 43 58 33 50 C22 42 11 56 9 69 C3 91 21 101 42 84" transform="translate(514 0)"/>
-<path d="M9 104 Q17 67 28 31 C37 7 49 15 45 26 C42 40 29 51 16 55 M5 60 Q21 58 37 55" transform="translate(561 0)"/>
-<path d="M30 50 C11 47 3 72 9 86 C15 100 36 92 43 74 C48 64 43 51 30 50" transform="translate(600 0)"/>
-<path d="M10 92 L20 53 L16 72 Q31 45 41 57" transform="translate(650 0)"/>
-<path d="M7 72 C26 75 43 58 33 50 C22 42 11 56 9 69 C3 91 21 101 42 84" transform="translate(693 0)"/>
-
-<path d="M8 20 Q27 17 43 18 M26 19 Q20 56 17 88 M2 91 Q20 88 34 89" transform="translate(764 0)"/>
-
-<path d="M40 56 C23 41 9 58 8 76 C7 94 22 100 36 83 Q43 73 46 54 Q35 87 44 91 Q49 94 53 88" transform="translate(833 0)"/>
-<path d="M10 92 L19 53 Q14 79 16 75 C26 55 36 48 40 57 Q43 63 34 91 C48 59 57 50 64 56 C70 63 58 86 65 91 Q69 94 75 87" transform="translate(885 0)"/>
-<path d="M6 91 l1 -1" transform="translate(959 0)"/>
+<g transform="translate(332.2 115) scale(0.64)" fill="none" stroke="#9467e6" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 20 Q27 17 43 18 M26 19 Q20 56 17 88 M2 91 Q20 88 34 89"/>
+<path transform="translate(69 0)" d="M23 34 Q18 55 12 77 C8 94 17 97 31 86 M4 56 Q19 53 35 51"/>
+<path transform="translate(106 0)" d="M10 93 Q17 56 25 20 C28 8 29 12 27 25 L13 75 C23 56 35 48 42 55 C47 61 37 85 44 91 Q49 94 53 88"/>
+<path transform="translate(159 0)" d="M16 55 Q6 88 14 91 Q20 94 25 88 M22 38 l1 -2"/>
+<path transform="translate(183 0)" d="M10 92 L20 53 L16 74 Q33 47 42 56 C48 64 35 86 44 91 Q49 94 53 88"/>
+<path transform="translate(236 0)" d="M12 92 Q19 54 27 20 M17 75 L47 51 M19 74 Q30 70 37 89 Q43 94 50 88"/>
 </g>
 </svg>
