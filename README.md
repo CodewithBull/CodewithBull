@@ -1,81 +1,95 @@
 <div align="center">
 
-# Hey, I'm Ehtesham Saifi 👋
-### Entrepreneur · Product Builder · ByteBuildrz
+# Ehtesham Saifi
 
-**Building useful digital products for real people, from India.**
-
-[![Entrepreneurship](https://img.shields.io/badge/Focus-Entrepreneurship-0E7490?style=flat-square&labelColor=111827)](https://github.com/CodewithBull)
-[![Building together](https://img.shields.io/badge/Building%20with-Sugam%20Deol-10B981?style=flat-square&labelColor=111827)](https://github.com/Sugamdeol)
-[![Made for Bharat](https://img.shields.io/badge/Made%20for-Bharat-F59E0B?style=flat-square&labelColor=111827)](https://github.com/CodewithBull)
+<p>
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Collaborate-378ADD?style=flat-square&labelColor=0a0a0a" />
+  <img src="https://img.shields.io/badge/Building-Jeeniq-1D9E75?style=flat-square&labelColor=0a0a0a" />
+  <img src="https://img.shields.io/badge/Founder-Hyperlocal%20Services-EF9F27?style=flat-square&labelColor=0a0a0a" />
+</p>
 
 </div>
 
 ---
 
-## 🚀 About me
+## ⚡ About Me
 
-I'm a product-first entrepreneur and builder. I work with [Sugam Deol](https://github.com/Sugamdeol) to turn practical problems into real products — from the first idea and prototype to distribution, user feedback and iteration.
+I build real products from zero to deployed — raw idea → working, scalable system. Currently building **Jeeniq**, a hyperlocal on-demand home services marketplace for Tier 3 & 4 India. Full-stack builder with a bias for action, a prompt-engineering obsession, and a love for solving unsexy infrastructure problems that actually matter.
 
-I care about the business behind the software: why someone needs it, how they discover it, whether they would pay for it, and how we can make it genuinely better.
+```
+🔭  Building     →  Jeeniq — hyperlocal home services for Bharat (Gajraula, UP → India)
+🧠  Interested   →  LLM Agents · Prompt Engineering · Real-World AI · Marketplace Dynamics
+⚙️  Exploring    →  Supabase · Edge Functions · PWA · UPI Payments · PostGIS
+🌱  Learning     →  Startup GTM · Backend Architecture · AI-Augmented Development
+🌍  Vision       →  The Urban Company for India's 100+ Tier 3 cities
+```
 
-- **Building:** Digital products, interactive learning experiences, and useful tools for Indian consumers and businesses.
-- **Exploring:** AI-assisted development, 3D web experiences, automation, and consumer app growth.
-- **Learning:** Product strategy, entrepreneurship, and sustainable go-to-market.
-- **Belief:** Ship something useful, learn from real users, and keep improving.
+---
 
-## 🏗️ Ventures & products
+## 🏗️ What I'm Building
 
-A selection of the products I work on, including shared projects built with Sugam.
+### [Jeeniq](https://jeeniq.in) — *Your Home Genie*
+> **Wish It. We Do It.**
 
-<table>
+A hyperlocal on-demand home services marketplace built for **Tier 3 & 4 India** — starting from Gajraula, UP. Think Urban Company, but for the 90% of Indian cities it hasn't reached yet.
+
+- 🔧 Services: Plumbing, Electrical, AC Repair, Cleaning, Beauty & more
+- 📱 PWA-first for low-end Android devices & patchy connectivity
+
+---
+
+## 🌟 Featured Projects
+
+Projects from our collaboration and [Sugam’s portfolio](https://github.com/Sugamdeol), with original repository ownership preserved.
+
+<table align="center">
 <tr>
-<td width="50%" valign="top">
+<td width="50%">
 
-### [Jeeniq](https://jeeniq.in)
-**Hyperlocal home services**
-
-Co-building a marketplace aimed at bringing convenient home services to underserved Indian cities.
-
-[![Visit Jeeniq](https://img.shields.io/badge/Explore-Jeeniq-10B981?style=flat-square)](https://jeeniq.in)
+**[📸 UltraReal Prompt Architect](https://github.com/Sugamdeol/UltraReal-Prompt-Architect)**
+Agent skill that turns short ideas into photorealistic image-generation prompts — photography briefs, not keyword dumps.
 
 </td>
-<td width="50%" valign="top">
+<td width="50%">
 
-### [Lab20](https://lab20-cbse.vercel.app/)
-**Interactive science practicals**
-
-3D virtual Physics and Chemistry experiments, procedural guidance and viva revision for CBSE learners.
-
-[![Visit Lab20](https://img.shields.io/badge/Explore-Lab20-0E7490?style=flat-square)](https://lab20-cbse.vercel.app/)
+**[🥗 CalcuBite](https://github.com/Sugamdeol/CalcuBite)** · [Live](https://nutriscanai.vercel.app/)
+Snap your food, get an instant AI-powered nutrition breakdown.
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%">
 
-### [Labora](https://labora12.vercel.app/)
-**Virtual practical learning**
-
-A digital practical laboratory with interactive experiments and revision resources across science subjects, including Biology.
-
-[![Visit Labora](https://img.shields.io/badge/Explore-Labora-7C3AED?style=flat-square)](https://labora12.vercel.app/)
+**[📝 parchi](https://github.com/Sugamdeol/parchi)** · [Live](https://parchibysd.vercel.app)
+No-login, privacy-first text sharing — likho, chhota link banao, WhatsApp pe bhejo.
 
 </td>
-<td width="50%" valign="top">
+<td width="50%">
 
-### [KINETIC](https://kinetic3d.vercel.app/)
-**Fitness, made visual**
+**[🥛 Doodh Diary Hisab](https://github.com/Sugamdeol/doodh-diary-hisab)** · [Live](https://doodhhisabsd.vercel.app)
+PWA for dairy farmers to log milk production & manage monthly hisab.
 
-Interactive 3D anatomy and exercise-form guidance designed to make training easier to understand.
+</td>
+</tr>
+<tr>
+<td width="50%">
 
-[![Visit KINETIC](https://img.shields.io/badge/Explore-KINETIC-F59E0B?style=flat-square)](https://kinetic3d.vercel.app/)
+**[🎓 JEE Predictor](https://github.com/Sugamdeol/jee-predictor)**
+JEE Mains 2026 percentile & rank predictor with NIT/IIIT cutoff analysis.
+
+</td>
+<td width="50%">
+
+**[🔥 RoastMaster AI](https://github.com/Sugamdeol/roastmaster-ai)** · [Live](https://roastmaster-ai.vercel.app)
+Upload a selfie, get roasted — personas, intensity levels & audio playback.
 
 </td>
 </tr>
 </table>
 
-## 💻 Featured repositories
+---
+
+## 💻 More from my public repositories
 
 <table>
 <tr>
