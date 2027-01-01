@@ -1,7 +1,7 @@
 <div align="center">
 
 <p>
-  <img src="./assets/handwritten-name.svg" alt="Ehtesham Saifi" width="580" />
+  <img src="./assets/handwritten-name.svg" alt="Ehtesham Saifi — I turn ideas into products." width="580" />
 </p>
 
 <p>
@@ -13,10 +13,6 @@
 </div>
 
 ---
-
-<p align="center">
-  <img src="./assets/founders-desk.svg" alt="The Founder's Desk — entrepreneurship, practical products, and field notes" width="900" />
-</p>
 
 ## ⚡ About Me
 
