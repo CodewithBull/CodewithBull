@@ -150,8 +150,8 @@ An AI-assisted Indian stock-market research project combining web interfaces, ma
 
 <div align="center">
 
-<img alt="GitHub contribution statistics" height="160" src="https://github-readme-stats.vercel.app/api?username=CodewithBull&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;title_color=38BDF8&amp;icon_color=10B981" />
-<img alt="Top languages in public repositories" height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CodewithBull&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;title_color=38BDF8" />
+<img alt="GitHub contribution statistics" height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=CodewithBull&amp;theme=tokyonight" />
+<img alt="Languages by public commits" height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=CodewithBull&amp;theme=tokyonight" />
 
 <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=CodewithBull&amp;theme=tokyonight&amp;hide_border=true&amp;ring=38BDF8&amp;fire=F59E0B" />
 
